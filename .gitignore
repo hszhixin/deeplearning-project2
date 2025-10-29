@@ -13,9 +13,7 @@ venv.bak/
 Python cache files
 
 pycache/
-*.py
-
-$$cod$$
+*.py[cod]
 
 
 *$py.class
@@ -31,20 +29,20 @@ data/adv_nadir/
 
 data/adv_oblique/
 
-*.npz
+#*.npz
 
-*.ply
+#*.ply
 
-*.pth
+#*.pth
 
-*.bin
+#*.bin
 
-*Output results 
+#*Output results 
 
-*superglue_results/
+#*superglue_results/
 
-*adv_results_*/
+#*adv_results_*/
 
-*OS generated files
+#*OS generated files
 
-*.DS_Store Thumbs.db
+#*.DS_Store Thumbs.db
