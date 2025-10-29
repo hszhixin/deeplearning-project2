@@ -1,0 +1,50 @@
+Conda environments
+
+/envs/
+/venv/
+/.env
+/.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+Python cache files
+
+pycache/
+*.py
+
+$$cod$$
+
+
+*$py.class
+
+IDE files
+
+.vscode/
+.idea/
+
+data/my_dataset/
+
+data/adv_nadir/
+
+data/adv_oblique/
+
+*.npz
+
+*.ply
+
+*.pth
+
+*.bin
+
+*Output results 
+
+*superglue_results/
+
+*adv_results_*/
+
+*OS generated files
+
+*.DS_Store Thumbs.db
